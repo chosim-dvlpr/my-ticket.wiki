@@ -4,7 +4,7 @@ main ← dev ← feature/#이슈번호
 
 ## 커밋 전략
 
-feat: [FE/BE] 내용~
+[FE/BE] feat: 내용~
 
 ## Merge 전략
 
